@@ -67,6 +67,9 @@ sketch → code → refine → ship
 
 | Project | What it does | Focus |
 | --- | --- | --- |
+| [shopkart-mern](https://github.com/triptikarn/shopkart-mern) | MERN stack e-commerce app — React storefront with Express + MongoDB API and JWT auth | MERN · React · Express · MongoDB · JWT |
+| [expense-tracker-react](https://github.com/triptikarn/expense-tracker-react) | Expense Tracker — React edition with JWT auth | React · Vite · JWT |
+| [taskflow-react](https://github.com/triptikarn/taskflow-react) | TaskFlow — React edition, task manager with JWT auth | React · Vite · JWT |
 | [E-commerce-website-](https://github.com/triptikarn/E-commerce-website-) | A modern e-commerce web application built with React JS | React · UI |
 | [lyrics-finder](https://github.com/triptikarn/lyrics-finder) | Search songs and view lyrics, with search history — React + Vite | React · API |
 | [Interactive--visualization-dashboard-](https://github.com/triptikarn/Interactive--visualization-dashboard-) | Data dashboard with pie, line and bar charts for complex metrics | JavaScript · Charts |
@@ -82,9 +85,9 @@ sketch → code → refine → ship
 
 ## REAL WORK. REAL PROGRESS.
 
-<img src="builder-pass.png" alt="BUILDER PASS — Tripti Karn, @triptikarn, Front-End Web Developer, 16 public repos, 87 contributions" width="100%"/>
+<img src="builder-pass.png" alt="BUILDER PASS — Tripti Karn, @triptikarn, Front-End Web Developer, 23 public repos, 87 contributions" width="100%"/>
 
-| 16 | 87 | 06 |
+| 23 | 87 | 06 |
 | --- | --- | --- |
 | **PUBLIC PROJECTS** | **CONTRIBUTIONS (LAST YEAR)** | **FEATURED BUILDS** |
 
