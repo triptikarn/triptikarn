@@ -8,13 +8,7 @@
 
 I build interfaces that feel alive — responsive pages, interactive dashboards and small web apps with HTML, CSS, JavaScript and React. Every project here started as a blank file and ended as something you can click, search, play and explore.
 
-💻 [GitHub](https://github.com/triptikarn) · 💼 [LinkedIn](https://www.linkedin.com/in/tripti-karn-39233333b/) · ✉️ tkarn78@gmail.com
-
-> 🟢 **Open to coding internships** — Full Stack / MERN · Remote or Delhi NCR (Delhi · Noida · Faridabad) · BSc 2nd year student
->
-> 📩 Recruiters: **tkarn78@gmail.com** — I reply to internship opportunities.
->
-> ⭐ If a project helps you, a star or follow means a lot — I build and learn in public.
+💻 [GitHub](https://github.com/triptikarn) · 💼 [LinkedIn](https://www.linkedin.com/in/tripti-karn-39233333b/) · ✉️ triptikarn6@gmail.com
 
 ---
 
@@ -118,7 +112,7 @@ Responsive design   ████████████████████
 | --- | --- |
 | 💻 GitHub | [@triptikarn](https://github.com/triptikarn) |
 | 💼 LinkedIn | [Tripti Karn](https://www.linkedin.com/in/tripti-karn-39233333b/) |
-| ✉️ Email | tkarn78@gmail.com |
+| ✉️ Email | triptikarn6@gmail.com |
 | 🌐 Portfolio | [triptikarn.github.io/portfolio](https://triptikarn.github.io/portfolio/) |
 
 ---
